@@ -1,16 +1,10 @@
-# mini_app_widgits
+## 🏆 Mini App: Widget Catalog
 
-A new Flutter project.
+This is a small Flutter mini app that shows a **catalog of lesser-known widgets**.  
+Each widget is displayed in a scrollable list with a small demo.  
 
-## Getting Started
+ 
 
-This project is a starting point for a Flutter application.
+Here is a demo of the app:
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![Widget Catalog Demo](demofile/demoooo.gif)
